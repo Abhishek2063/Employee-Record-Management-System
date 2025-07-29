@@ -2,6 +2,11 @@ from fastapi import FastAPI
 from fastapi.openapi.utils import get_openapi
 from contextlib import asynccontextmanager
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 from app.routes import auth_route,user_route, attendance_routes
 from app.core.database import Base, engine
 from app.models import user, attendance_session
